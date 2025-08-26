@@ -1,16 +1,273 @@
+
 <!DOCTYPE html>
-<html>
-
+<html lang="ko">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width">
-  <title>replit</title>
-  <link href="style.css" rel="stylesheet" type="text/css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>김디자인 - 시각디자인 포트폴리오</title>
+    <link href="style.css" rel="stylesheet" type="text/css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
-
 <body>
-  Hello world
-  <script src="script.js"></script>
-</body>
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-container">
+            <div class="logo">KIM DESIGN</div>
+            <div class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link">홈</a>
+                <a href="#about" class="nav-link">소개</a>
+                <a href="#portfolio" class="nav-link">포트폴리오</a>
+                <a href="#contact" class="nav-link">연락처</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
 
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="glass-card hero-card">
+                <h1>안녕하세요, 저는 <span class="highlight">김디자인</span>입니다</h1>
+                <p>창의적이고 혁신적인 시각디자인으로 브랜드의 가치를 높이는 디자이너입니다.</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" onclick="scrollToSection('portfolio')">
+                        <i class="fas fa-eye"></i> 작품 보기
+                    </button>
+                    <button class="btn btn-secondary" onclick="scrollToSection('contact')">
+                        <i class="fas fa-envelope"></i> 연락하기
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="floating-elements">
+            <div class="floating-shape shape1"></div>
+            <div class="floating-shape shape2"></div>
+            <div class="floating-shape shape3"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text glass-card">
+                    <h3>시각디자인에 대한 열정</h3>
+                    <p>저는 3년간 시각디자인을 전공하며 브랜딩, 편집디자인, 웹디자인 등 다양한 분야에서 경험을 쌓아왔습니다. 각 프로젝트마다 클라이언트의 니즈를 정확히 파악하여 창의적이면서도 실용적인 솔루션을 제공합니다.</p>
+                    
+                    <div class="skills">
+                        <h4>전문 분야</h4>
+                        <div class="skill-tags">
+                            <span class="skill-tag">브랜드 아이덴티티</span>
+                            <span class="skill-tag">편집 디자인</span>
+                            <span class="skill-tag">웹 디자인</span>
+                            <span class="skill-tag">일러스트레이션</span>
+                            <span class="skill-tag">패키지 디자인</span>
+                            <span class="skill-tag">타이포그래피</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-stats">
+                    <div class="stat-item glass-card">
+                        <div class="stat-number">15+</div>
+                        <div class="stat-label">완료된 프로젝트</div>
+                    </div>
+                    <div class="stat-item glass-card">
+                        <div class="stat-number">3</div>
+                        <div class="stat-label">수상 경력</div>
+                    </div>
+                    <div class="stat-item glass-card">
+                        <div class="stat-number">100%</div>
+                        <div class="stat-label">고객 만족도</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2 class="section-title">Portfolio</h2>
+            <div class="portfolio-filter">
+                <button class="filter-btn active" data-filter="all">전체</button>
+                <button class="filter-btn" data-filter="branding">브랜딩</button>
+                <button class="filter-btn" data-filter="editorial">편집디자인</button>
+                <button class="filter-btn" data-filter="web">웹디자인</button>
+            </div>
+            
+            <div class="portfolio-grid">
+                <div class="portfolio-item glass-card" data-category="branding">
+                    <div class="portfolio-image">
+                        <div class="placeholder-image">
+                            <i class="fas fa-image"></i>
+                            <span>브랜드 로고 디자인</span>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h4>카페 브랜드 아이덴티티</h4>
+                        <p>모던하고 친환경적인 이미지의 카페 브랜드 디자인</p>
+                        <div class="portfolio-tags">
+                            <span>로고</span>
+                            <span>브랜딩</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item glass-card" data-category="editorial">
+                    <div class="portfolio-image">
+                        <div class="placeholder-image">
+                            <i class="fas fa-book"></i>
+                            <span>매거진 레이아웃</span>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h4>라이프스타일 매거진</h4>
+                        <p>감각적인 레이아웃과 타이포그래피의 매거진 디자인</p>
+                        <div class="portfolio-tags">
+                            <span>편집</span>
+                            <span>레이아웃</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item glass-card" data-category="web">
+                    <div class="portfolio-image">
+                        <div class="placeholder-image">
+                            <i class="fas fa-desktop"></i>
+                            <span>웹사이트 디자인</span>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h4>포트폴리오 웹사이트</h4>
+                        <p>반응형 디자인의 개인 포트폴리오 웹사이트</p>
+                        <div class="portfolio-tags">
+                            <span>웹디자인</span>
+                            <span>UI/UX</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item glass-card" data-category="branding">
+                    <div class="portfolio-image">
+                        <div class="placeholder-image">
+                            <i class="fas fa-box"></i>
+                            <span>패키지 디자인</span>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h4>화장품 패키지</h4>
+                        <p>럭셔리 화장품 브랜드의 패키지 디자인</p>
+                        <div class="portfolio-tags">
+                            <span>패키지</span>
+                            <span>브랜딩</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item glass-card" data-category="editorial">
+                    <div class="portfolio-image">
+                        <div class="placeholder-image">
+                            <i class="fas fa-newspaper"></i>
+                            <span>포스터 디자인</span>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h4>영화 포스터</h4>
+                        <p>독립 영화를 위한 감성적인 포스터 디자인</p>
+                        <div class="portfolio-tags">
+                            <span>포스터</span>
+                            <span>그래픽</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item glass-card" data-category="web">
+                    <div class="portfolio-image">
+                        <div class="placeholder-image">
+                            <i class="fas fa-mobile-alt"></i>
+                            <span>모바일 앱 UI</span>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h4>쇼핑 앱 UI</h4>
+                        <p>사용자 친화적인 모바일 쇼핑 앱 인터페이스</p>
+                        <div class="portfolio-tags">
+                            <span>모바일</span>
+                            <span>UI/UX</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contact</h2>
+            <div class="contact-content">
+                <div class="contact-info glass-card">
+                    <h3>함께 작업해요!</h3>
+                    <p>새로운 프로젝트나 협업 제안이 있으시면 언제든 연락주세요. 창의적인 아이디어로 함께 멋진 결과물을 만들어보아요.</p>
+                    
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <i class="fas fa-envelope"></i>
+                            <span>kimdesign@email.com</span>
+                        </div>
+                        <div class="contact-method">
+                            <i class="fas fa-phone"></i>
+                            <span>+82 10-1234-5678</span>
+                        </div>
+                        <div class="contact-method">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>서울, 대한민국</span>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-behance"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-dribbble"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                
+                <form class="contact-form glass-card">
+                    <div class="form-group">
+                        <input type="text" placeholder="이름" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="이메일" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" placeholder="제목" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="메시지를 입력해주세요..." rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fas fa-paper-plane"></i> 메시지 보내기
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 김디자인. 모든 권리 보유.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
 </html>
